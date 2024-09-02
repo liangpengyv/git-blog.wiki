@@ -1,3 +1,9 @@
-- [Home](https://github.com/liangpengyv/git-blog/wiki)
-  - [一个测试页面](https://github.com/liangpengyv/git-blog/wiki/一个测试页面)
-  - [一个测试页面01](https://github.com/liangpengyv/git-blog/wiki/一个测试页面01)
+**[首页](./Home)**
+
+**入门**
+- [安装指南](./一个测试页面)
+- [快速入门](./一个测试页面01)
+
+**高级主题**
+- [自定义配置](./一个测试页面02)
+- [插件开发](./一个测试页面03)
